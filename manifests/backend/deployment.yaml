@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  namespace: todolist
+  labels:
+    app: backend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+      - image: exam-kubernetes-backend:latest
+        name: backend
+        imagePullPolicy: IfNotPresent
+        ports:
+        - name: http
+          containerPort: 8000
