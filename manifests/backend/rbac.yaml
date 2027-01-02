@@ -10,7 +10,7 @@ metadata:
   name: pod-creator
   namespace: todolist
 rules:
-  - apiGroups: [""] # groupe "core", celui des pods
+  - apiGroups: [""]
     resources: ["pods"]
     verbs: ["create"]
 ---

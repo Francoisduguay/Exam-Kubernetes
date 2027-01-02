@@ -41,5 +41,4 @@ Thumbs.db
 kubernetes/
 
 
-# Secrets Kubernetes en clair
 manifests/**/secret.yaml
