@@ -15,6 +15,9 @@ spec:
       labels:
         app: frontend
     spec:
+      serviceAccountName: todolist-app
+      # nginx n'appelle pas l'API Kubernetes : pas de jeton dans ce pod
+      automountServiceAccountToken: false
       containers:
       - image: exam-kubernetes-frontend:latest
         name: frontend

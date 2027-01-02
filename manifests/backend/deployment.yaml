@@ -15,6 +15,7 @@ spec:
       labels:
         app: backend
     spec:
+      serviceAccountName: todolist-app
       containers:
       - image: exam-kubernetes-backend:latest
         name: backend
